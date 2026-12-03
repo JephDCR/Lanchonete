@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanchonete Sabor da Ilha</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Caveat:wght@700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Lanchonete Sabor da Ilha</h1>
+    <nav>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#pedido">Monte seu pedido</a>
+      <a href="#orcamento">Orçamento</a>
+    </nav>
+  </header>
+  <main>
+    <section id="cardapio">
+  <div class="destaque">
+    <div>
+      <p class="chamada">Feito na hora, feito com carinho</p>
+      <h2>Sabor que é <span>da Ilha</span></h2>
+      <p>Lanches, batata frita e bebidas geladas em São José.</p>
+      <a class="botao" href="#pedido">Fazer pedido</a>
+      <a class="botao vazado" href="#orcamento">Orçamento para festas</a>
+    </div>
+    <img src="img/x-bacon.jpg" alt="Foto do X-Bacon">
+  </div>
+  <ul class="faixa">
+    <li><strong>Feito na hora</strong>Preparado quando você pede.</li>
+    <li><strong>10% de desconto</strong>Em pedidos acima de R$ 50,00.</li>
+    <li><strong>Para festas</strong>Peça seu orçamento pelo site.</li>
+  </ul>
+  <div class="area-clara">
+      <p class="chamada">Nosso menu</p>
+      <h2>Cardápio</h2>
+      <div class="cards">
+      <article class="card">
+        <img src="img/x-salada.jpg" alt="Foto de X-Salada">
+        <div class="card-texto">
+          <h3>X-Salada</h3>
+          <p>Pão, hambúrguer, queijo, alface, tomate e maionese da casa.</p>
+          <div class="preco-linha">
+            <p class="preco">R$ 18,00</p>
+            <button type="button" class="adicionar" data-item="x-salada" aria-label="Adicionar ao pedido">+</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/x-bacon.jpg" alt="Foto de X-Bacon">
+        <div class="card-texto">
+          <h3>X-Bacon</h3>
+          <p>Pão, hambúrguer, queijo derretido e bacon crocante.</p>
+          <div class="preco-linha">
+            <p class="preco">R$ 22,00</p>
+            <button type="button" class="adicionar" data-item="x-bacon" aria-label="Adicionar ao pedido">+</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/batata.jpg" alt="Foto de Batata frita">
+        <div class="card-texto">
+          <h3>Batata frita</h3>
+          <p>Porção sequinha e crocante, com sal na medida.</p>
+          <div class="preco-linha">
+            <p class="preco">R$ 12,00</p>
+            <button type="button" class="adicionar" data-item="batata" aria-label="Adicionar ao pedido">+</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/refrigerante.jpg" alt="Foto de Refrigerante lata">
+        <div class="card-texto">
+          <h3>Refrigerante lata</h3>
+          <p>Fanta Laranja em lata, bem gelada.</p>
+          <div class="preco-linha">
+            <p class="preco">R$ 6,00</p>
+            <button type="button" class="adicionar" data-item="refrigerante" aria-label="Adicionar ao pedido">+</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/suco.jpg" alt="Foto de Suco natural">
+        <div class="card-texto">
+          <h3>Suco natural</h3>
+          <p>Suco natural de abacaxi, feito na hora.</p>
+          <div class="preco-linha">
+            <p class="preco">R$ 8,00</p>
+            <button type="button" class="adicionar" data-item="suco" aria-label="Adicionar ao pedido">+</button>
+          </div>
+        </div>
+      </article>
+      </div>
+      <p class="ir-pedido"><a class="botao" href="#pedido">Montar meu pedido</a></p>
+      <p id="adicionado" role="status"></p>
+  </div>
+  <div class="promo">
+    <div>
+      <p class="chamada">Complete o pedido</p>
+      <h2>Passou de R$ 50,00?</h2>
+      <p>Você ganha 10% de desconto.</p>
+      <a class="botao" href="#pedido">Montar pedido</a>
+    </div>
+    <div class="sobre">
+      <p class="chamada">Sobre nós</p>
+      <h2>Lanche de verdade</h2>
+      <p>A Sabor da Ilha é uma lanchonete de São José que prepara cada pedido na hora.</p>
+    </div>
+  </div>
+    </section>
+    <section id="pedido">
+      <h2>Monte seu pedido</h2>
+      <div class="linha">
+        <label for="q-x-salada">X-Salada <small>R$ 18,00</small></label>
+        <div class="contador">
+          <button type="button" data-passo="-1" aria-label="Diminuir">−</button>
+          <input type="number" id="q-x-salada" class="quantidade" data-preco="1800" min="0" step="1" value="0" inputmode="numeric">
+          <button type="button" data-passo="1" aria-label="Aumentar">+</button>
+        </div>
+      </div>
+      <div class="linha">
+        <label for="q-x-bacon">X-Bacon <small>R$ 22,00</small></label>
+        <div class="contador">
+          <button type="button" data-passo="-1" aria-label="Diminuir">−</button>
+          <input type="number" id="q-x-bacon" class="quantidade" data-preco="2200" min="0" step="1" value="0" inputmode="numeric">
+          <button type="button" data-passo="1" aria-label="Aumentar">+</button>
+        </div>
+      </div>
+      <div class="linha">
+        <label for="q-batata">Batata frita <small>R$ 12,00</small></label>
+        <div class="contador">
+          <button type="button" data-passo="-1" aria-label="Diminuir">−</button>
+          <input type="number" id="q-batata" class="quantidade" data-preco="1200" min="0" step="1" value="0" inputmode="numeric">
+          <button type="button" data-passo="1" aria-label="Aumentar">+</button>
+        </div>
+      </div>
+      <div class="linha">
+        <label for="q-refrigerante">Refrigerante lata <small>R$ 6,00</small></label>
+        <div class="contador">
+          <button type="button" data-passo="-1" aria-label="Diminuir">−</button>
+          <input type="number" id="q-refrigerante" class="quantidade" data-preco="600" min="0" step="1" value="0" inputmode="numeric">
+          <button type="button" data-passo="1" aria-label="Aumentar">+</button>
+        </div>
+      </div>
+      <div class="linha">
+        <label for="q-suco">Suco natural <small>R$ 8,00</small></label>
+        <div class="contador">
+          <button type="button" data-passo="-1" aria-label="Diminuir">−</button>
+          <input type="number" id="q-suco" class="quantidade" data-preco="800" min="0" step="1" value="0" inputmode="numeric">
+          <button type="button" data-passo="1" aria-label="Aumentar">+</button>
+        </div>
+      </div>
+      <div class="resumo" aria-live="polite">
+        <p>Subtotal: <span id="subtotal">R$ 0,00</span></p>
+        <p>Desconto: <span id="desconto">R$ 0,00</span></p>
+        <p class="total">Total: <span id="total">R$ 0,00</span></p>
+        <p>Pedidos acima de R$ 50,00 ganham 10% de desconto.</p>
+      </div>
+    </section>
+    <section id="orcamento">
+      <h2>Orçamento para festas</h2>
+      <form id="form-orcamento" novalidate>
+        <label for="nome">Nome *</label>
+        <input type="text" id="nome" required>
+        <label for="email">E-mail *</label>
+        <input type="email" id="email" required>
+        <label for="data">Data do evento *</label>
+        <input type="date" id="data" required>
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" rows="4"></textarea>
+        <button type="submit">Pedir orçamento</button>
+        <p id="aviso" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="colunas">
+      <div><h3>Sabor da Ilha</h3><p><strong>Endereço:</strong> Rua Exemplo, 123, Centro, São José/SC</p></div>
+      <div><h3>Horário</h3><p><strong>Horário:</strong> terça a domingo, das 17h às 23h</p></div>
+      <div><h3>Links</h3><p><a href="#cardapio">Cardápio</a><br><a href="#pedido">Monte seu pedido</a><br><a href="#orcamento">Orçamento</a></p></div>
+    </div>
+    <p><strong>Créditos das imagens:</strong> [preencher a fonte e a licença de cada foto].</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
